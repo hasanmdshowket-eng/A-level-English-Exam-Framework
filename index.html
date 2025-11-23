@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-Level English Literature: Exam Framework</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Global Typography & Background */
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #fdfbf7; /* Warm Paper Tone */
+            color: #1a202c;
+        }
+
+        /* Chart Container Utilities */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+
+        /* "Academic Card" Styling - Sharp edges, borders, paper feel */
+        .academic-card {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e0;
+            border-top: 4px solid #005A8D; /* Brilliant Blue Accent */
+            padding: 2rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* Flow Chart Steps - Literary Edition */
+        .flow-step {
+            position: relative;
+            padding: 1.5rem;
+            background-color: #fff;
+            border: 1px solid #007B9E;
+            border-left: 6px solid #007B9E;
+            margin-bottom: 1rem;
+        }
+        
+        .flow-arrow {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 2rem;
+            margin-bottom: 1rem;
+            color: #005A8D;
+            font-size: 1.5rem;
+        }
+
+        /* Assessment Objective "Tags" - More subtle/classic */
+        .ao-tag {
+            display: inline-block;
+            border: 1px solid #007B9E;
+            color: #005A8D;
+            background-color: #f0f9ff;
+            padding: 2px 8px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            font-style: italic;
+            margin-right: 6px;
+            margin-top: 4px;
+        }
+
+        /* Section Dividers */
+        .section-divider {
+            border-bottom: 2px double #e2e8f0;
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body class="leading-relaxed">
+
+    <!-- Masthead Header -->
+    <header class="bg-white border-b-4 border-[#005A8D] py-10 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-6xl font-bold text-[#00407A] mb-2 tracking-tight">A-Level English Literature</h1>
+            <div class="h-1 w-24 bg-[#00CBA5] mx-auto mb-4"></div>
+            <p class="text-2xl italic text-gray-600">The Examination Framework & Assessment Architecture</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-6 md:p-12 max-w-7xl">
+
+        <!-- Introduction Section -->
+        <section id="overview" class="mb-20">
+            <div class="text-center mb-10">
+                <h2 class="text-4xl font-bold text-[#005A8D] mb-4">Qualification Structure</h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto border-t border-b border-gray-300 py-4 italic">
+                    "The structure of the A-Level typically comprises three distinct components: two external examinations and one internal non-exam assessment."
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Weighting Chart -->
+                <div class="academic-card">
+                    <h3 class="text-2xl font-bold text-center text-[#1a202c] mb-2 border-b pb-2">Component Weighting</h3>
+                    <p class="text-center text-gray-600 mb-6 italic">Visualizing the contribution of each module to the final grade.</p>
+                    <div class="chart-container">
+                        <canvas id="weightingChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Key Metrics Grid -->
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="academic-card flex items-center justify-between">
+                        <div>
+                            <p class="text-lg text-gray-500 uppercase tracking-widest text-sm">Total Components</p>
+                            <h4 class="text-3xl font-bold text-[#005A8D]">Three Modules</h4>
+                        </div>
+                        <span class="text-5xl font-serif text-[#e2e8f0]">I-III</span>
+                    </div>
+                    
+                    <div class="academic-card">
+                        <div class="flex justify-between items-end border-bottom border-gray-200 pb-2 mb-2">
+                            <span class="text-lg font-bold text-gray-700">Examinations</span>
+                            <span class="text-3xl font-bold text-[#007B9E]">~80%</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Comprising Drama, Poetry, and Prose analysis under timed conditions.</p>
+                    </div>
+
+                    <div class="academic-card">
+                        <div class="flex justify-between items-end border-bottom border-gray-200 pb-2 mb-2">
+                            <span class="text-lg font-bold text-gray-700">Coursework (NEA)</span>
+                            <span class="text-3xl font-bold text-[#00A1A8]">~20%</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">Independent comparative study (Non-Exam Assessment).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Assessment Objectives Section -->
+        <section id="aos" class="mb-20">
+            <div class="section-divider text-center">
+                <h2 class="text-3xl font-bold text-[#005A8D]">The Assessment Objectives (AOs)</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Left Text Column -->
+                <div class="lg:col-span-1 space-y-4">
+                    <p class="text-lg text-justify text-gray-800">
+                        Success in English Literature relies on mastery of specific skills, known as Assessment Objectives. These range from the technical accuracy of your writing (AO1) to your engagement with critical interpretations (AO5).
+                    </p>
+                    <div class="p-6 bg-[#f0f9ff] border-l-4 border-[#005A8D]">
+                        <p class="italic text-[#005A8D] font-medium">
+                            "Candidates must demonstrate not just knowledge of the text, but an understanding of the craft of writing and the context of creation."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Chart Column -->
+                <div class="lg:col-span-2 academic-card">
+                    <h3 class="text-xl font-bold text-center mb-6">Distribution of Marks by Skill</h3>
+                    <div class="chart-container" style="max-width: 100%;">
+                        <canvas id="aoChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exam Papers Breakdown -->
+        <section id="papers" class="mb-20">
+            <div class="section-divider text-center">
+                <h2 class="text-3xl font-bold text-[#005A8D]">Examination Syllabus Breakdown</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Paper 1 -->
+                <div>
+                    <div class="bg-[#00407A] text-white p-4 text-center">
+                        <h3 class="text-2xl font-bold">Paper 1: Drama & Poetry</h3>
+                        <p class="italic opacity-80">Literary Genres (e.g., Tragedy/Comedy)</p>
+                    </div>
+                    <div class="border-l border-r border-b border-gray-300 p-6 bg-white">
+                        <div class="flow-step">
+                            <h4 class="text-xl font-bold text-[#005A8D] mb-1">Section A: Shakespeare</h4>
+                            <p class="text-gray-700 text-sm mb-2">Analysis of an extract + broad essay.</p>
+                            <div><span class="ao-tag">AO1</span><span class="ao-tag">AO2</span><span class="ao-tag">AO3</span><span class="ao-tag">AO5</span></div>
+                        </div>
+                        <div class="flow-arrow">▼</div>
+                        <div class="flow-step">
+                            <h4 class="text-xl font-bold text-[#005A8D] mb-1">Section B: Drama/Poetry</h4>
+                            <p class="text-gray-700 text-sm mb-2">Essay on a second drama or poetry text.</p>
+                            <div><span class="ao-tag">AO1</span><span class="ao-tag">AO2</span><span class="ao-tag">AO3</span></div>
+                        </div>
+                        <div class="flow-arrow">▼</div>
+                        <div class="flow-step">
+                            <h4 class="text-xl font-bold text-[#005A8D] mb-1">Section C: Linked Texts</h4>
+                            <p class="text-gray-700 text-sm mb-2">Comparative essay connecting two texts.</p>
+                            <div><span class="ao-tag">AO1</span><span class="ao-tag">AO3</span><span class="ao-tag">AO4</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paper 2 -->
+                <div>
+                    <div class="bg-[#007B9E] text-white p-4 text-center">
+                        <h3 class="text-2xl font-bold">Paper 2: Texts in Context</h3>
+                        <p class="italic opacity-80">Period Studies (e.g., Modern Times, WWI)</p>
+                    </div>
+                    <div class="border-l border-r border-b border-gray-300 p-6 bg-white h-full">
+                        <div class="flow-step">
+                            <h4 class="text-xl font-bold text-[#005A8D] mb-1">Section A: Set Text</h4>
+                            <p class="text-gray-700 text-sm mb-2">Focused essay on a core prose/poetry text.</p>
+                            <div><span class="ao-tag">AO1</span><span class="ao-tag">AO2</span><span class="ao-tag">AO3</span></div>
+                        </div>
+                        <div class="flow-arrow">▼</div>
+                        <div class="flow-step">
+                            <h4 class="text-xl font-bold text-[#005A8D] mb-1">Section B: Contextual Comparison</h4>
+                            <p class="text-gray-700 text-sm mb-2">Comparative essay on two texts within the period.</p>
+                            <div><span class="ao-tag">AO3</span><span class="ao-tag">AO4</span><span class="ao-tag">AO5</span></div>
+                        </div>
+                        <div class="mt-8 p-4 bg-gray-50 border border-gray-200 text-center italic text-gray-600">
+                            "Includes Unseen Material analysis in some specifications."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEA Section -->
+        <section id="nea" class="mb-20">
+            <div class="academic-card bg-[#fdfbf7] border-[#00A1A8]">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h2 class="text-3xl font-bold text-[#005A8D] mb-4">Independent Critical Study (NEA)</h2>
+                        <p class="text-lg text-gray-700 mb-4">
+                            The Non-Exam Assessment allows for a high degree of autonomy. Students select two texts—typically one pre-1900—and formulate a comparative argument.
+                        </p>
+                        <ul class="list-disc pl-5 space-y-2 text-gray-800 italic">
+                            <li>2,500 Word Limit (Approximate)</li>
+                            <li>Critical & Contextual focus</li>
+                            <li>Internal Assessment / External Moderation</li>
+                        </ul>
+                    </div>
+                    <div class="flex flex-col gap-4">
+                         <div class="p-4 border border-[#00A1A8] bg-white text-center">
+                             <span class="block text-4xl font-bold text-[#00A1A8] mb-1">Comparison</span>
+                             <span class="block text-sm uppercase tracking-wide text-gray-500">The Core Requirement</span>
+                         </div>
+                         <div class="p-4 border border-[#00A1A8] bg-white text-center">
+                             <span class="block text-4xl font-bold text-[#00A1A8] mb-1">Theory</span>
+                             <span class="block text-sm uppercase tracking-wide text-gray-500">Critical Lens Application</span>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Question Types Grid -->
+        <section id="q-types" class="mb-12">
+            <div class="section-divider text-center">
+                <h2 class="text-3xl font-bold text-[#005A8D]">Taxonomy of Question Types</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="academic-card hover:bg-gray-50 transition-colors">
+                    <h3 class="text-xl font-bold text-[#00407A] mb-2">The Extract Question</h3>
+                    <p class="text-sm text-gray-600 mb-3 italic">"Analyze the significance of..."</p>
+                    <p class="text-gray-800 text-sm">Close reading skills. Zooming in on language, form, and structure within a specific passage.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="academic-card hover:bg-gray-50 transition-colors">
+                    <h3 class="text-xl font-bold text-[#00407A] mb-2">The Debate Question</h3>
+                    <p class="text-sm text-gray-600 mb-3 italic">"'Othello is a villain.' Discuss."</p>
+                    <p class="text-gray-800 text-sm">Requires engagement with critical viewpoints (AO5). Arguing for or against a specific statement.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="academic-card hover:bg-gray-50 transition-colors">
+                    <h3 class="text-xl font-bold text-[#00407A] mb-2">The Comparative Essay</h3>
+                    <p class="text-sm text-gray-600 mb-3 italic">"Compare how both texts present..."</p>
+                    <p class="text-gray-800 text-sm">Synthesizing arguments across two texts. Focusing on connections (AO4) and context (AO3).</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#1a202c] text-white py-8 text-center border-t-8 border-[#005A8D]">
+        <p class="font-serif italic text-gray-400">Framework Visualization</p>
+        <p class="text-sm text-gray-500 mt-2">Note: Specific weightings may vary slightly between examination boards (AQA, OCR, Edexcel).</p>
+    </footer>
+
+    <!-- Chart Configuration Script -->
+    <script>
+        // --- Configuration & Utilities ---
+        
+        // Setting Global Font to Times New Roman
+        Chart.defaults.font.family = "'Times New Roman', Times, serif";
+        Chart.defaults.color = '#1a202c';
+
+        // Vibrant Palette: Brilliant Blues (Retained for data visibility)
+        const palette = {
+            darkBlue: '#00407A',
+            primary: '#005A8D',
+            secondary: '#007B9E',
+            teal: '#00A1A8',
+            brightTeal: '#00CBA5',
+            light: '#64E8B4'
+        };
+
+        // Text wrapping utility for long academic labels
+        function wrapLabels(label, maxWidth) {
+            const words = label.split(' ');
+            let lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > maxWidth) {
+                    lines.push(currentLine.trim());
+                    currentLine = word + ' ';
+                } else {
+                    currentLine += word + ' ';
+                }
+            });
+            lines.push(currentLine.trim());
+            return lines;
+        }
+
+        // Standard tooltip config
+        const tooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    return Array.isArray(label) ? label.join(' ') : label;
+                }
+            },
+            backgroundColor: '#1a202c', // Dark background for contrast
+            titleFont: { family: "'Times New Roman', serif", size: 14 },
+            bodyFont: { family: "'Times New Roman', serif", size: 13 },
+            padding: 12,
+            cornerRadius: 0, // Sharp corners for academic feel
+            displayColors: false
+        };
+
+        // --- Chart 1: Weighting (Donut) ---
+        const ctxWeight = document.getElementById('weightingChart').getContext('2d');
+        new Chart(ctxWeight, {
+            type: 'doughnut',
+            data: {
+                labels: ['Paper 1: Drama & Poetry', 'Paper 2: Contexts', 'NEA: Coursework'],
+                datasets: [{
+                    data: [40, 40, 20],
+                    backgroundColor: [palette.primary, palette.secondary, palette.light],
+                    borderColor: '#ffffff',
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '55%',
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            font: { size: 14 },
+                            padding: 20,
+                            usePointStyle: true,
+                            pointStyle: 'rectRot' // Diamond shape typical in old charts
+                        }
+                    },
+                    tooltip: tooltipConfig
+                }
+            }
+        });
+
+        // --- Chart 2: Assessment Objectives (Horizontal Bar) ---
+        const aoData = [
+            { label: "AO1: Argument & Terminology", val: 28, color: palette.darkBlue },
+            { label: "AO2: Analysis of Methods", val: 26, color: palette.primary },
+            { label: "AO3: Contextual Understanding", val: 22, color: palette.secondary },
+            { label: "AO4: Connections & Comparison", val: 12, color: palette.teal },
+            { label: "AO5: Critical Interpretations", val: 12, color: palette.brightTeal }
+        ];
+
+        const ctxAO = document.getElementById('aoChart').getContext('2d');
+        new Chart(ctxAO, {
+            type: 'bar',
+            data: {
+                labels: aoData.map(d => wrapLabels(d.label, 25)), // Wrap long AO descriptions
+                datasets: [{
+                    label: 'Weighting (%)',
+                    data: aoData.map(d => d.val),
+                    backgroundColor: aoData.map(d => d.color),
+                    barPercentage: 0.6
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        grid: { color: '#e2e8f0', drawBorder: false },
+                        ticks: { font: { size: 12 } }
+                    },
+                    y: {
+                        grid: { display: false },
+                        ticks: { font: { size: 13, weight: 'bold' } }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: tooltipConfig
+                }
+            }
+        });
+    </script>
+</body>
+</html>
